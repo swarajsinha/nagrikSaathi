@@ -1,6 +1,7 @@
 {
- "run": "2026-11-28",
+ "run": "2026-11-29",
  "changed": [
+  "instant-e-pan",
   "marriage-certificate",
   "fake-loan-app",
   "abha-health-id",
@@ -8,7 +9,6 @@
   "cpgrams-public-grievance",
   "day-nulm",
   "ddu-gky",
-  "e-shram",
   "epfo-uan-activation",
   "jal-jeevan-mission",
   "janani-suraksha-yojana",
@@ -28,13 +28,14 @@
   "pmfby",
   "pmfme",
   "pmgkay",
-  "rashtriya-vayoshri-yojana",
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
   "vb-g-ram-g"
  ],
- "new": [],
+ "new": [
+  "pmkvy"
+ ],
  "manual_check": [
   "digilocker",
   "atal-pension-yojana",
@@ -42,8 +43,7 @@
   "jan-suraksha",
   "ladki-bahin-maharashtra",
   "national-consumer-helpline",
-  "pm-ajay",
-  "pmkvy"
+  "pm-ajay"
  ],
  "errors": [
   [
