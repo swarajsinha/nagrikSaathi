@@ -1,5 +1,5 @@
 {
- "run": "2026-11-29",
+ "run": "2026-11-30",
  "changed": [
   "instant-e-pan",
   "marriage-certificate",
@@ -7,13 +7,13 @@
   "abha-health-id",
   "ayushman-vay-vandana",
   "cpgrams-public-grievance",
-  "day-nulm",
   "ddu-gky",
   "epfo-uan-activation",
   "jal-jeevan-mission",
   "janani-suraksha-yojana",
   "kisan-credit-card",
   "lakhpati-didi-day-nrlm",
+  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
   "pm-internship",
@@ -28,14 +28,14 @@
   "pmfby",
   "pmfme",
   "pmgkay",
+  "rashtriya-vayoshri-yojana",
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
+  "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
- "new": [
-  "pmkvy"
- ],
+ "new": [],
  "manual_check": [
   "digilocker",
   "atal-pension-yojana",
@@ -43,7 +43,8 @@
   "jan-suraksha",
   "ladki-bahin-maharashtra",
   "national-consumer-helpline",
-  "pm-ajay"
+  "pm-ajay",
+  "pmkvy"
  ],
  "errors": [
   [
@@ -97,6 +98,10 @@
   [
    "nsap",
    "<urlopen error [Errno -2] Name or service not known>"
+  ],
+  [
+   "pm-kusum",
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
   ],
   [
    "pm-mudra",
