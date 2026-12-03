@@ -1,15 +1,14 @@
 {
- "run": "2026-12-01",
+ "run": "2026-12-03",
  "changed": [
-  "disability-certificate",
   "marriage-certificate",
   "fake-loan-app",
+  "aadhaar-update-uidai",
   "abha-health-id",
   "ayushman-vay-vandana",
   "cpgrams-public-grievance",
   "day-nulm",
   "ddu-gky",
-  "e-shram",
   "epfo-uan-activation",
   "jal-jeevan-mission",
   "janani-suraksha-yojana",
@@ -17,7 +16,6 @@
   "lakhpati-didi-day-nrlm",
   "mission-shakti",
   "namaste",
-  "ncs-jobs",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -53,7 +51,7 @@
   ],
   [
    "caste-certificate-maharashtra",
-   "<urlopen error [Errno -3] Temporary failure in name resolution>"
+   "<urlopen error timed out>"
   ],
   [
    "death-certificate",
@@ -61,11 +59,11 @@
   ],
   [
    "domicile-certificate-maharashtra",
-   "<urlopen error [Errno -3] Temporary failure in name resolution>"
+   "<urlopen error timed out>"
   ],
   [
    "income-certificate-maharashtra",
-   "<urlopen error [Errno -3] Temporary failure in name resolution>"
+   "<urlopen error timed out>"
   ],
   [
    "voter-registration-form-6",
@@ -73,7 +71,7 @@
   ],
   [
    "aaple-sarkar-maharashtra",
-   "<urlopen error [Errno -3] Temporary failure in name resolution>"
+   "<urlopen error timed out>"
   ],
   [
    "free-legal-aid-nalsa",
@@ -93,11 +91,11 @@
   ],
   [
    "lek-ladki-maharashtra",
-   "<urlopen error [Errno -3] Temporary failure in name resolution>"
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi"
   ],
   [
    "mjpjay-maharashtra",
-   "<urlopen error [Errno -3] Temporary failure in name resolution>"
+   "<urlopen error timed out>"
   ],
   [
    "nsap",
@@ -134,10 +132,6 @@
   [
    "seekho-kamao-mp",
    "<urlopen error timed out>"
-  ],
-  [
-   "shahu-maharaj-fee-maharashtra",
-   "HTTP Error 503: Service Temporarily Unavailable"
   ],
   [
    "stand-up-india",
