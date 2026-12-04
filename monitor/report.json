@@ -1,9 +1,8 @@
 {
- "run": "2026-12-03",
+ "run": "2026-12-04",
  "changed": [
   "marriage-certificate",
   "fake-loan-app",
-  "aadhaar-update-uidai",
   "abha-health-id",
   "ayushman-vay-vandana",
   "cpgrams-public-grievance",
@@ -79,7 +78,7 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error timed out>"
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
   ],
   [
    "ladki-bahin-maharashtra",
@@ -120,6 +119,10 @@
   [
    "pmjdy",
    "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+  ],
+  [
+   "rti-online-central",
+   "HTTP Error 302: The HTTP server returned a redirect error that would lead to an "
   ],
   [
    "samagra-shiksha",
