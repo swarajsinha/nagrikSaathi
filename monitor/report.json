@@ -1,5 +1,5 @@
 {
- "run": "2026-12-04",
+ "run": "2026-12-05",
  "changed": [
   "marriage-certificate",
   "fake-loan-app",
@@ -31,6 +31,7 @@
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
+  "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
  "new": [],
@@ -122,7 +123,7 @@
   ],
   [
    "rti-online-central",
-   "HTTP Error 302: The HTTP server returned a redirect error that would lead to an "
+   "<urlopen error timed out>"
   ],
   [
    "samagra-shiksha",
