@@ -28,3 +28,20 @@ var std=(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matc
 window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;b.hidden=false});
 window.addEventListener('appinstalled',function(){b.hidden=true});
 b.addEventListener('click',function(){if(dp){dp.prompt();dp.userChoice.finally(function(){dp=null;b.hidden=true})}})})();
+
+/* ===== ऊपर की "ऐप की तरह इंस्टॉल करें" पट्टी (सिर्फ़ जब browser अनुमति दे; ✕ से बंद) ===== */
+(function(){try{var K="ia_bar_x",dp=null;
+try{if(localStorage.getItem(K)==="1")return}catch(e){}
+if((window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||navigator.standalone)return;
+if(/[?&]src=app/.test(location.search)||document.documentElement.classList.contains("app"))return;
+function hi(){return /^hi/i.test(document.documentElement.lang||"")}
+function txt(b){var h=hi();b.querySelector(".ia-t").textContent=h?"📲 इस वेबसाइट को ऐप की तरह फ़ोन में रखें":"📲 Keep this website on your phone like an app";b.querySelector(".ia-i").textContent=h?"इंस्टॉल":"Install";b.querySelector(".ia-x").setAttribute("aria-label",h?"बंद करें":"Close")}
+function show(){if(document.getElementById("iabar"))return;var b=document.createElement("div");b.id="iabar";
+b.innerHTML='<span class="ia-t"></span><button type="button" class="ia-i"></button><button type="button" class="ia-x">✕</button>';txt(b);
+b.querySelector(".ia-i").onclick=function(){if(dp){dp.prompt();dp.userChoice.finally(function(){dp=null;b.remove()})}};
+b.querySelector(".ia-x").onclick=function(){try{localStorage.setItem(K,"1")}catch(e){}b.remove()};
+var h=document.querySelector("body > header, header#hd, header.site-header, header");if(h&&h.parentNode)h.parentNode.insertBefore(b,h.nextSibling);else document.body.insertBefore(b,document.body.firstChild);
+try{new MutationObserver(function(){txt(b)}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})}catch(e){}}
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;if(document.body)show();else document.addEventListener("DOMContentLoaded",show)});
+window.addEventListener("appinstalled",function(){var b=document.getElementById("iabar");if(b)b.remove()});
+}catch(e){}})();
