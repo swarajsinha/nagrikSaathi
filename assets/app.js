@@ -49,5 +49,11 @@ window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=
 window.addEventListener("appinstalled",function(){var b=document.getElementById("iabar");if(b)b.remove()});
 }catch(e){}})();
 
-/* Offline helper for the installed app (see /sw.js) */
-(function(){try{if("serviceWorker" in navigator&&location.protocol==="https:"&&window.self===window.top){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}}catch(e){}})();
+/* Offline helper for the installed app (see /sw.js). In the installed app, or once someone
+   opens the install help, it saves every page so the whole site works without internet. */
+(function(){try{if(!("serviceWorker" in navigator)||location.protocol!=="https:"||window.self!==window.top)return;
+window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})});
+function saveAll(){try{navigator.serviceWorker.ready.then(function(r){if(r.active)r.active.postMessage("save-all-pages")})}catch(e){}}
+var std=(window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;
+if(std)window.addEventListener("load",saveAll);
+window.addEventListener("appinstalled",saveAll);document.addEventListener("id-install-open",saveAll)}catch(e){}})();

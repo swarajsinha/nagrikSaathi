@@ -87,6 +87,7 @@
   function open(e) {
     if (!ON) return;
     if (e && typeof e.prompt === "function") dp = e;
+    try { document.dispatchEvent(new Event("id-install-open")); } catch (x) {}
     close();
     var c = color(), p = platform(), n = appName() || (hi() ? "इस वेबसाइट" : "this website");
     box = el("div", { position: "fixed", top: "0", left: "0", right: "0", bottom: "0", zIndex: "2147483000", background: "rgba(0,0,0,.55)", display: "flex",
