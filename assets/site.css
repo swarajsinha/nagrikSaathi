@@ -21,3 +21,5 @@ button,.btn{font:inherit;min-height:44px;padding:6px 14px;border:2px solid var(-
 
 .hero{max-width:860px;position:relative;margin:0 0 1em;border-radius:12px;overflow:hidden;line-height:0}.hero img{width:100%;height:auto;display:block}.hero .hb{position:absolute;top:80.07%;height:12.6%;border-radius:8px;cursor:pointer}.hero .hb1{left:5.08%;width:18.36%}.hero .hb2{left:25.29%;width:16.41%}.hero .hb:hover{box-shadow:0 0 0 3px rgba(255,255,255,.7)}.hero .hb:focus-visible{outline:3px solid #ffbf00;outline-offset:2px}
 .hbm{display:none}@media(max-width:600px){.hbm{display:flex;gap:.6em;margin:-.4em 0 1em}.hbm .btn{flex:1;text-align:center;color:#fff;border:0;padding:.7em .4em;border-radius:8px;text-decoration:none;font-weight:600}.hbm .hbo{background:#E8641B}.hbm .hbt{background:#1F7F95}.hbm .btn{display:block}.hbm .btn small{display:block;font-weight:400;color:#fff;opacity:.9}}
+
+.ninst{background:#fff;color:#0B5D6B;border:2px solid #0B5D6B;border-radius:999px;padding:10px 18px;font-weight:700;font-size:1rem;cursor:pointer}.ninst[hidden]{display:none}

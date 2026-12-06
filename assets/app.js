@@ -21,3 +21,10 @@ var CQ=[['🏦','बैंक की समस्या','Banking problem','प�
 if(ct){ct.innerHTML=CQ.map(function(x,i){return '<button type="button" data-i="'+i+'">'+x[0]+' <span lang="hi">'+x[1]+'</span><span lang="en">'+x[2]+'</span></button>'}).join(' ');ct.onclick=function(e){var b=e.target.closest('button');if(!b)return;var x=CQ[b.dataset.i];d.getElementById('ca').innerHTML='<p class="note"><span lang="hi">'+x[3]+'</span><span lang="en">'+x[4]+'</span>'+(x[5]?' <a href="'+x[5]+'">→</a>':'')+'</p>'}}
 var cp=d.getElementById('cp');if(cp)cp.onclick=function(){var t='Nagrik Saathi report: '+d.getElementById('rt').value+' — '+d.getElementById('rx').value;try{navigator.clipboard.writeText(t);d.getElementById('cm').textContent=L()=='hi'?'कॉपी हो गया।':'Copied.'}catch(e){}};
 })();
+
+/* Install as an app: button shows only when the phone's browser allows it */
+(function(){var dp=null,b=document.getElementById('ninst');if(!b)return;
+var std=(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||navigator.standalone;if(std)return;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;b.hidden=false});
+window.addEventListener('appinstalled',function(){b.hidden=true});
+b.addEventListener('click',function(){if(dp){dp.prompt();dp.userChoice.finally(function(){dp=null;b.hidden=true})}})})();
