@@ -52,6 +52,8 @@
     title: ["📲 ऐप की तरह इंस्टॉल करें", "📲 Install as an app"],
     why: ["होम स्क्रीन पर {n} का आइकन बनेगा और एक टैप में खुलेगी। कोई डाउनलोड फ़ाइल नहीं, कोई लॉगिन नहीं, पूरी तरह फ़्री।",
       "Put {n} on your home screen as an icon that opens in one tap. No download file, no login, completely free."],
+    off: ["📶 इंस्टॉल करने के बाद बिना इंटरनेट भी चलेगी: एक बार खोले गए पेज बाद में बिना इंटरनेट के भी खुलेंगे।",
+      "📶 Works even without internet once installed: pages you have opened before will open later without internet too."],
     now: ["अभी इंस्टॉल करें", "Install now"],
     and: [["Chrome में ऊपर दाईं ओर ⋮ (तीन बिंदु) दबाएँ।", "\"Install app / ऐप इंस्टॉल करें\" या \"Add to Home screen / होम स्क्रीन पर जोड़ें\" दबाएँ।", "\"इंस्टॉल\" दबाएँ। होम स्क्रीन पर आइकन आ जाएगा।"],
       ["In Chrome, tap ⋮ (three dots) at the top right.", "Tap \"Install app\" or \"Add to Home screen\".", "Tap \"Install\". The icon appears on your home screen."]],
@@ -100,7 +102,9 @@
     x.type = "button"; x.setAttribute("aria-label", t("close")); x.addEventListener("click", close);
     card.appendChild(x);
     card.appendChild(el("h3", { margin: "0 0 8px", fontSize: "19px", color: c }, t("title")));
-    card.appendChild(el("p", { margin: "0 0 14px", color: "#444", fontSize: "15px" }, t("why").replace("{n}", n)));
+    card.appendChild(el("p", { margin: "0 0 10px", color: "#444", fontSize: "15px" }, t("why").replace("{n}", n)));
+    card.appendChild(el("p", { margin: "0 0 14px", color: "#0f5132", background: "#e8f6ee", border: "1px solid #b7e1c8",
+      borderRadius: "10px", padding: "9px 11px", fontSize: "14.5px", fontWeight: "600" }, t("off")));
 
     if (dp) {
       var b = el("button", { display: "block", width: "100%", border: "0", borderRadius: "12px", background: c, color: "#fff",
@@ -133,6 +137,42 @@
     document.addEventListener("keydown", onKey);
     try { ok.focus(); } catch (e) {}
   }
+
+  /* Optional top bar (data-bar="1"), for sites that have no bar of their own. ✕ hides it for good. */
+  function bar() {
+    try {
+      if (cfg.bar !== "1" || !ON || standalone() || document.getElementById("iabar")) return;
+      try { if (localStorage.getItem("ia_bar_x") === "1") return; } catch (e) {}
+      var c = color();
+      var b = el("div", { display: "flex", alignItems: "center", gap: "10px", background: c, color: "#fff", padding: "8px 12px",
+        font: "600 14px/1.35 system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans Devanagari',sans-serif", position: "relative", zIndex: "50" });
+      b.id = "iabar";
+      var tx = el("span", { flex: "1", minWidth: "0" });
+      var ib = el("button", { border: "0", borderRadius: "999px", background: "#fff", color: c, font: "700 14px system-ui,sans-serif",
+        padding: "7px 14px", cursor: "pointer", flex: "none" });
+      var xb = el("button", { border: "0", background: "transparent", color: "#fff", fontSize: "18px", cursor: "pointer", padding: "2px 6px", flex: "none" }, "✕");
+      ib.type = xb.type = "button";
+      function txt() {
+        tx.textContent = hi() ? "📲 इसे ऐप की तरह फ़ोन में रखें, इंस्टॉल करने पर बिना इंटरनेट भी चलेगी" : "📲 Keep it on your phone like an app: once installed, it works even without internet";
+        ib.textContent = hi() ? "इंस्टॉल" : "Install";
+        xb.setAttribute("aria-label", hi() ? "बंद करें" : "Close");
+      }
+      txt();
+      ib.addEventListener("click", function () { open(); });
+      xb.addEventListener("click", function () { try { localStorage.setItem("ia_bar_x", "1"); } catch (e) {} if (b.parentNode) b.parentNode.removeChild(b); });
+      b.appendChild(tx); b.appendChild(ib); b.appendChild(xb);
+      var h = cfg.barPos === "top" ? null : document.querySelector("body > header, header");
+      if (h && h.parentNode) h.parentNode.insertBefore(b, h.nextSibling); else document.body.insertBefore(b, document.body.firstChild);
+      try { new MutationObserver(txt).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] }); } catch (e) {}
+      window.addEventListener("appinstalled", function () { if (b.parentNode) b.parentNode.removeChild(b); });
+    } catch (e) {}
+  }
+  function barWhenReady() {
+    if (!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent || "") && !dp) return;
+    if (document.body) bar(); else document.addEventListener("DOMContentLoaded", bar);
+  }
+  barWhenReady();
+  try { window.addEventListener("beforeinstallprompt", function () { setTimeout(barWhenReady, 0); }); } catch (e) {}
 
   window.IDInstall = {
     open: open,

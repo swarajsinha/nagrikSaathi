@@ -38,7 +38,7 @@ try{if(localStorage.getItem(K)==="1")return}catch(e){}
 if((window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||navigator.standalone)return;
 if(/[?&]src=app/.test(location.search)||document.documentElement.classList.contains("app"))return;
 function hi(){return /^hi/i.test(document.documentElement.lang||"")}
-function txt(b){var h=hi();b.querySelector(".ia-t").textContent=h?"📲 इस वेबसाइट को ऐप की तरह फ़ोन में रखें":"📲 Keep this website on your phone like an app";b.querySelector(".ia-i").textContent=h?"इंस्टॉल":"Install";b.querySelector(".ia-x").setAttribute("aria-label",h?"बंद करें":"Close")}
+function txt(b){var h=hi();b.querySelector(".ia-t").textContent=h?"📲 इसे ऐप की तरह फ़ोन में रखें, इंस्टॉल करने पर बिना इंटरनेट भी चलेगी":"📲 Keep it on your phone like an app: once installed, it works even without internet";b.querySelector(".ia-i").textContent=h?"इंस्टॉल":"Install";b.querySelector(".ia-x").setAttribute("aria-label",h?"बंद करें":"Close")}
 function show(){if(document.getElementById("iabar"))return;var b=document.createElement("div");b.id="iabar";
 b.innerHTML='<span class="ia-t"></span><button type="button" class="ia-i"></button><button type="button" class="ia-x">✕</button>';txt(b);
 b.querySelector(".ia-i").onclick=function(){if(window.IDInstall){IDInstall.open(dp);dp=null}else if(dp){dp.prompt();dp.userChoice.finally(function(){dp=null;b.remove()})}};
