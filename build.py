@@ -152,6 +152,7 @@ for s,rs in STATEREC.items():
 # ---- write
 shutil.rmtree('dist',ignore_errors=True);os.makedirs('dist/assets')
 for f in('site.css','app.js'): shutil.copy('assets/'+f,'dist/assets/'+f)
+shutil.copy('assets/install-help.js','dist/install-help.js')
 shutil.copytree('assets/img','dist/assets/img')
 json.dump({"id":"/","name":"नागरिक साथी · Nagrik Saathi","short_name":"Nagrik Saathi","description":"सरकारी जानकारी, सरल और साफ़ — Government information, simple and clear","lang":"hi","start_url":"/","scope":"/","display":"standalone","background_color":"#F6F9FA","theme_color":"#0B5D6B","icons":[{"src":"/assets/img/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"/assets/img/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]},open('dist/manifest.webmanifest','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 for p,h in OUT.items():
