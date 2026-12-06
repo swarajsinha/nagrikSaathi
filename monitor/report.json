@@ -1,12 +1,11 @@
 {
- "run": "2026-12-05",
+ "run": "2026-12-06",
  "changed": [
   "marriage-certificate",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
   "cpgrams-public-grievance",
-  "day-nulm",
   "ddu-gky",
   "epfo-uan-activation",
   "jal-jeevan-mission",
@@ -31,7 +30,6 @@
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
-  "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
  "new": [],
