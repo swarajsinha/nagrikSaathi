@@ -153,8 +153,9 @@ for s,rs in STATEREC.items():
 shutil.rmtree('dist',ignore_errors=True);os.makedirs('dist/assets')
 for f in('site.css','app.js'): shutil.copy('assets/'+f,'dist/assets/'+f)
 shutil.copy('assets/install-help.js','dist/install-help.js')
+shutil.copy('assets/sw.js','dist/sw.js')
 shutil.copytree('assets/img','dist/assets/img')
-json.dump({"id":"/","name":"नागरिक साथी · Nagrik Saathi","short_name":"Nagrik Saathi","description":"सरकारी जानकारी, सरल और साफ़ — Government information, simple and clear","lang":"hi","start_url":"/","scope":"/","display":"standalone","background_color":"#F6F9FA","theme_color":"#0B5D6B","icons":[{"src":"/assets/img/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"/assets/img/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]},open('dist/manifest.webmanifest','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+json.dump({"id":"/","name":"नागरिक साथी · Nagrik Saathi","short_name":"Nagrik Saathi","description":"सरकारी जानकारी, सरल और साफ़ — Government information, simple and clear","lang":"hi","start_url":"/","scope":"/","display":"standalone","background_color":"#F6F9FA","theme_color":"#0B5D6B","icons":[{"src":"/assets/img/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"/assets/img/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"/assets/img/icon-maskable-192.png","sizes":"192x192","type":"image/png","purpose":"maskable"},{"src":"/assets/img/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open('dist/manifest.webmanifest','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 for p,h in OUT.items():
     fp='dist/404.html' if p=='/404.html' else f'dist{p}index.html'
     os.makedirs(os.path.dirname(fp),exist_ok=True);open(fp,'w',encoding='utf-8').write(h)

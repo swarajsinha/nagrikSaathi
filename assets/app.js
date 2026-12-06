@@ -48,3 +48,6 @@ try{new MutationObserver(function(){txt(b)}).observe(document.documentElement,{a
 window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;if(document.body)show();else document.addEventListener("DOMContentLoaded",show)});if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent||"")){if(document.body)show();else document.addEventListener("DOMContentLoaded",show)}
 window.addEventListener("appinstalled",function(){var b=document.getElementById("iabar");if(b)b.remove()});
 }catch(e){}})();
+
+/* Offline helper for the installed app (see /sw.js) */
+(function(){try{if("serviceWorker" in navigator&&location.protocol==="https:"&&window.self===window.top){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}}catch(e){}})();
