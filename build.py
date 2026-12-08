@@ -162,7 +162,7 @@ for p,h in OUT.items():
 json.dump(IDX,open('dist/search-index.json','w',encoding='utf-8'),ensure_ascii=False)
 open('dist/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{SITE}{p}</loc><lastmod>{d if p.count("/")<3 else d}</lastmod></url>' for p,d in PAGES)+'</urlset>')
 open('dist/robots.txt','w').write(f'User-agent: *\nAllow: /\nDisallow: /search/\nSitemap: {SITE}/sitemap.xml\n')
-open('dist/_headers','w').write("/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), geolocation=(), microphone=(self)\n  Content-Security-Policy: default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; form-action 'self'; base-uri 'self'\n")
+open('dist/_headers','w').write("/*\n  Strict-Transport-Security: max-age=31536000\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), geolocation=(), microphone=(self)\n  Content-Security-Policy: default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; form-action 'self'; base-uri 'self'\n")
 print(len(PAGES),'pages; SITE =',SITE,'; site updated',SITE_UPDATED,'; build date',NOW)
 for f in EXPIRED: print('EXPIRED (hidden):',f)
 for f in REVIEW_DUE: print('REVIEW DUE:',f)

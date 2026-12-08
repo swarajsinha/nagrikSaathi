@@ -1,3 +1,5 @@
+/* Always open over https (secure): needed for install, offline, phone lock and camera */
+(function(){try{var l=location;if(l.protocol==="http:"&&!/^(localhost|127\.|192\.168\.|10\.|\[)/.test(l.hostname))l.replace("https://"+l.host+l.pathname+l.search+l.hash)}catch(e){}})();
 (function(){var d=document,R=d.documentElement,S={getItem:function(){},setItem:function(){}};try{S=localStorage}catch(e){}
 function L(){return R.dataset.lang||'hi'}function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function setL(l){R.dataset.lang=l;R.lang=l;try{S.setItem('l',l)}catch(e){}d.querySelectorAll('[data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==l)})}
