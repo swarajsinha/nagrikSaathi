@@ -1,7 +1,6 @@
 {
- "run": "2026-12-08",
+ "run": "2026-12-09",
  "changed": [
-  "marriage-certificate",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -13,10 +12,10 @@
   "janani-suraksha-yojana",
   "kisan-credit-card",
   "lakhpati-didi-day-nrlm",
-  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
   "ncs-jobs",
+  "nsp-scholarship",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -33,7 +32,6 @@
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
-  "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
  "new": [],
@@ -68,6 +66,10 @@
    "<urlopen error timed out>"
   ],
   [
+   "marriage-certificate",
+   "<urlopen error timed out>"
+  ],
+  [
    "voter-registration-form-6",
    "<urlopen error [Errno 104] Connection reset by peer>"
   ],
@@ -81,7 +83,7 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error timed out>"
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
   ],
   [
    "ladki-bahin-maharashtra",
