@@ -1,5 +1,5 @@
 {
- "run": "2026-12-09",
+ "run": "2026-12-10",
  "changed": [
   "fake-loan-app",
   "abha-health-id",
@@ -15,7 +15,6 @@
   "mission-shakti",
   "namaste",
   "ncs-jobs",
-  "nsp-scholarship",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -32,6 +31,7 @@
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
+  "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
  "new": [],
@@ -41,7 +41,6 @@
   "ayushman-bharat-pmjay",
   "jan-suraksha",
   "national-consumer-helpline",
-  "pm-ajay",
   "pmkvy"
  ],
  "errors": [
@@ -104,6 +103,10 @@
   [
    "nsap",
    "<urlopen error [Errno -2] Name or service not known>"
+  ],
+  [
+   "pm-ajay",
+   "<urlopen error timed out>"
   ],
   [
    "pm-mudra",
