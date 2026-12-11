@@ -1,6 +1,7 @@
 {
- "run": "2026-12-10",
+ "run": "2026-12-11",
  "changed": [
+  "marriage-certificate",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -30,9 +31,9 @@
   "rashtriya-vayoshri-yojana",
   "ration-card-nfsa",
   "samagra-id-mp",
+  "shabari-awas-maharashtra",
   "udyam-registration",
-  "vayoshri-maharashtra",
-  "vb-g-ram-g"
+  "vayoshri-maharashtra"
  ],
  "new": [],
  "manual_check": [
@@ -41,6 +42,7 @@
   "ayushman-bharat-pmjay",
   "jan-suraksha",
   "national-consumer-helpline",
+  "pm-ajay",
   "pmkvy"
  ],
  "errors": [
@@ -65,12 +67,12 @@
    "<urlopen error timed out>"
   ],
   [
-   "marriage-certificate",
-   "<urlopen error timed out>"
-  ],
-  [
    "voter-registration-form-6",
    "<urlopen error [Errno 104] Connection reset by peer>"
+  ],
+  [
+   "aadhaar-update-uidai",
+   "<urlopen error timed out>"
   ],
   [
    "aaple-sarkar-maharashtra",
@@ -82,7 +84,7 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "<urlopen error timed out>"
   ],
   [
    "ladki-bahin-maharashtra",
@@ -101,12 +103,12 @@
    "<urlopen error timed out>"
   ],
   [
-   "nsap",
-   "<urlopen error [Errno -2] Name or service not known>"
+   "nikshay-poshan-yojana",
+   "<urlopen error timed out>"
   ],
   [
-   "pm-ajay",
-   "<urlopen error timed out>"
+   "nsap",
+   "<urlopen error [Errno -2] Name or service not known>"
   ],
   [
    "pm-mudra",
@@ -145,12 +147,20 @@
    "<urlopen error timed out>"
   ],
   [
+   "shahu-maharaj-fee-maharashtra",
+   "HTTP Error 503: Service Temporarily Unavailable"
+  ],
+  [
    "stand-up-india",
    "<urlopen error timed out>"
   ],
   [
    "tirth-darshan-mp",
    "<urlopen error timed out>"
+  ],
+  [
+   "vb-g-ram-g",
+   "The read operation timed out"
   ]
  ]
 }
