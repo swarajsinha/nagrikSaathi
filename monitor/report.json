@@ -1,7 +1,6 @@
 {
- "run": "2026-12-11",
+ "run": "2026-12-12",
  "changed": [
-  "marriage-certificate",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -12,10 +11,8 @@
   "jal-jeevan-mission",
   "janani-suraksha-yojana",
   "kisan-credit-card",
-  "lakhpati-didi-day-nrlm",
   "mission-shakti",
   "namaste",
-  "ncs-jobs",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -29,18 +26,14 @@
   "pmfme",
   "pmgkay",
   "rashtriya-vayoshri-yojana",
-  "ration-card-nfsa",
   "samagra-id-mp",
-  "shabari-awas-maharashtra",
   "udyam-registration",
-  "vayoshri-maharashtra"
+  "vb-g-ram-g"
  ],
  "new": [],
  "manual_check": [
   "digilocker",
-  "atal-pension-yojana",
   "ayushman-bharat-pmjay",
-  "jan-suraksha",
   "national-consumer-helpline",
   "pm-ajay",
   "pmkvy"
@@ -71,12 +64,16 @@
    "<urlopen error [Errno 104] Connection reset by peer>"
   ],
   [
-   "aadhaar-update-uidai",
+   "aaple-sarkar-maharashtra",
    "<urlopen error timed out>"
   ],
   [
-   "aaple-sarkar-maharashtra",
-   "<urlopen error timed out>"
+   "adip-disability-aids",
+   "The read operation timed out"
+  ],
+  [
+   "atal-pension-yojana",
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
   ],
   [
    "free-legal-aid-nalsa",
@@ -84,7 +81,11 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error timed out>"
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  ],
+  [
+   "jan-suraksha",
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
   ],
   [
    "ladki-bahin-maharashtra",
@@ -100,10 +101,6 @@
   ],
   [
    "mjpjay-maharashtra",
-   "<urlopen error timed out>"
-  ],
-  [
-   "nikshay-poshan-yojana",
    "<urlopen error timed out>"
   ],
   [
@@ -147,20 +144,12 @@
    "<urlopen error timed out>"
   ],
   [
-   "shahu-maharaj-fee-maharashtra",
-   "HTTP Error 503: Service Temporarily Unavailable"
-  ],
-  [
    "stand-up-india",
    "<urlopen error timed out>"
   ],
   [
    "tirth-darshan-mp",
    "<urlopen error timed out>"
-  ],
-  [
-   "vb-g-ram-g",
-   "The read operation timed out"
   ]
  ]
 }
