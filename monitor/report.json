@@ -1,5 +1,5 @@
 {
- "run": "2026-12-12",
+ "run": "2026-12-13",
  "changed": [
   "fake-loan-app",
   "abha-health-id",
@@ -11,6 +11,8 @@
   "jal-jeevan-mission",
   "janani-suraksha-yojana",
   "kisan-credit-card",
+  "lakhpati-didi-day-nrlm",
+  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
   "pm-internship",
@@ -26,8 +28,8 @@
   "pmfme",
   "pmgkay",
   "rashtriya-vayoshri-yojana",
+  "ration-card-nfsa",
   "samagra-id-mp",
-  "udyam-registration",
   "vb-g-ram-g"
  ],
  "new": [],
@@ -66,10 +68,6 @@
   [
    "aaple-sarkar-maharashtra",
    "<urlopen error timed out>"
-  ],
-  [
-   "adip-disability-aids",
-   "The read operation timed out"
   ],
   [
    "atal-pension-yojana",
@@ -150,6 +148,10 @@
   [
    "tirth-darshan-mp",
    "<urlopen error timed out>"
+  ],
+  [
+   "udyam-registration",
+   "The read operation timed out"
   ]
  ]
 }
