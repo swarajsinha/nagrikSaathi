@@ -1,20 +1,20 @@
 {
- "run": "2026-12-13",
+ "run": "2026-12-14",
  "changed": [
   "fake-loan-app",
+  "aadhaar-update-uidai",
   "abha-health-id",
   "ayushman-vay-vandana",
   "cpgrams-public-grievance",
-  "day-nulm",
   "ddu-gky",
+  "e-shram",
   "epfo-uan-activation",
   "jal-jeevan-mission",
   "janani-suraksha-yojana",
   "kisan-credit-card",
-  "lakhpati-didi-day-nrlm",
-  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
+  "ncs-jobs",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -30,6 +30,7 @@
   "rashtriya-vayoshri-yojana",
   "ration-card-nfsa",
   "samagra-id-mp",
+  "udyam-registration",
   "vb-g-ram-g"
  ],
  "new": [],
@@ -79,7 +80,7 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "<urlopen error timed out>"
   ],
   [
    "jan-suraksha",
@@ -148,10 +149,6 @@
   [
    "tirth-darshan-mp",
    "<urlopen error timed out>"
-  ],
-  [
-   "udyam-registration",
-   "The read operation timed out"
   ]
  ]
 }
