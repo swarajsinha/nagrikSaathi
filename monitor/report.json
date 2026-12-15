@@ -1,20 +1,22 @@
 {
- "run": "2026-12-14",
+ "run": "2026-12-15",
  "changed": [
+  "marriage-certificate",
   "fake-loan-app",
-  "aadhaar-update-uidai",
   "abha-health-id",
   "ayushman-vay-vandana",
   "cpgrams-public-grievance",
+  "day-nulm",
   "ddu-gky",
   "e-shram",
   "epfo-uan-activation",
   "jal-jeevan-mission",
   "janani-suraksha-yojana",
   "kisan-credit-card",
+  "lakhpati-didi-day-nrlm",
+  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
-  "ncs-jobs",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -64,6 +66,10 @@
   ],
   [
    "voter-registration-form-6",
+   "<urlopen error [Errno 104] Connection reset by peer>"
+  ],
+  [
+   "aadhaar-update-uidai",
    "<urlopen error [Errno 104] Connection reset by peer>"
   ],
   [
