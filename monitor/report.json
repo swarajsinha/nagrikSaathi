@@ -1,20 +1,16 @@
 {
- "run": "2026-12-15",
+ "run": "2026-12-16",
  "changed": [
-  "marriage-certificate",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
   "cpgrams-public-grievance",
   "day-nulm",
   "ddu-gky",
-  "e-shram",
   "epfo-uan-activation",
   "jal-jeevan-mission",
   "janani-suraksha-yojana",
   "kisan-credit-card",
-  "lakhpati-didi-day-nrlm",
-  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
   "pm-internship",
@@ -29,8 +25,6 @@
   "pmfby",
   "pmfme",
   "pmgkay",
-  "rashtriya-vayoshri-yojana",
-  "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
   "vb-g-ram-g"
@@ -69,10 +63,6 @@
    "<urlopen error [Errno 104] Connection reset by peer>"
   ],
   [
-   "aadhaar-update-uidai",
-   "<urlopen error [Errno 104] Connection reset by peer>"
-  ],
-  [
    "aaple-sarkar-maharashtra",
    "<urlopen error timed out>"
   ],
@@ -86,7 +76,7 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error timed out>"
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
   ],
   [
    "jan-suraksha",
