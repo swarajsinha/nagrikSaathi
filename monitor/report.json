@@ -1,5 +1,5 @@
 {
- "run": "2026-12-16",
+ "run": "2026-12-17",
  "changed": [
   "fake-loan-app",
   "abha-health-id",
@@ -11,6 +11,7 @@
   "jal-jeevan-mission",
   "janani-suraksha-yojana",
   "kisan-credit-card",
+  "lakhpati-didi-day-nrlm",
   "mission-shakti",
   "namaste",
   "pm-internship",
@@ -25,6 +26,8 @@
   "pmfby",
   "pmfme",
   "pmgkay",
+  "rashtriya-vayoshri-yojana",
+  "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
   "vb-g-ram-g"
@@ -33,6 +36,7 @@
  "manual_check": [
   "digilocker",
   "ayushman-bharat-pmjay",
+  "magel-tyala-saur-pump-maharashtra",
   "national-consumer-helpline",
   "pm-ajay",
   "pmkvy"
@@ -60,7 +64,7 @@
   ],
   [
    "voter-registration-form-6",
-   "<urlopen error [Errno 104] Connection reset by peer>"
+   "<urlopen error _ssl.c:1063: The handshake operation timed out>"
   ],
   [
    "aaple-sarkar-maharashtra",
@@ -123,6 +127,10 @@
    "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
   ],
   [
+   "ramai-awas-maharashtra",
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  ],
+  [
    "rti-online-central",
    "<urlopen error timed out>"
   ],
@@ -135,12 +143,28 @@
    "<urlopen error timed out>"
   ],
   [
+   "sanjay-gandhi-niradhar-maharashtra",
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  ],
+  [
    "seekho-kamao-mp",
    "<urlopen error timed out>"
   ],
   [
+   "shahu-maharaj-fee-maharashtra",
+   "HTTP Error 503: Service Temporarily Unavailable"
+  ],
+  [
+   "shravan-bal-maharashtra",
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  ],
+  [
    "stand-up-india",
    "<urlopen error timed out>"
+  ],
+  [
+   "swadhar-maharashtra",
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
   ],
   [
    "tirth-darshan-mp",
