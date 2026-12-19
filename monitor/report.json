@@ -1,5 +1,5 @@
 {
- "run": "2026-12-18",
+ "run": "2026-12-19",
  "changed": [
   "fake-loan-app",
   "abha-health-id",
@@ -69,6 +69,10 @@
   [
    "aaple-sarkar-maharashtra",
    "<urlopen error timed out>"
+  ],
+  [
+   "adip-disability-aids",
+   "[Errno 104] Connection reset by peer"
   ],
   [
    "atal-pension-yojana",
