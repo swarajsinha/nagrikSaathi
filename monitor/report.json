@@ -1,5 +1,5 @@
 {
- "run": "2026-12-19",
+ "run": "2026-12-20",
  "changed": [
   "fake-loan-app",
   "abha-health-id",
@@ -14,7 +14,6 @@
   "lakhpati-didi-day-nrlm",
   "mission-shakti",
   "namaste",
-  "ncs-jobs",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -31,6 +30,7 @@
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
+  "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
  "new": [],
@@ -71,10 +71,6 @@
    "<urlopen error timed out>"
   ],
   [
-   "adip-disability-aids",
-   "[Errno 104] Connection reset by peer"
-  ],
-  [
    "atal-pension-yojana",
    "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
   ],
@@ -84,7 +80,7 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error [Errno -3] Temporary failure in name resolution>"
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
   ],
   [
    "jan-suraksha",
