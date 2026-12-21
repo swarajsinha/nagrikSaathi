@@ -1,5 +1,5 @@
 {
- "run": "2026-12-20",
+ "run": "2026-12-21",
  "changed": [
   "fake-loan-app",
   "abha-health-id",
@@ -33,9 +33,10 @@
   "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
- "new": [],
+ "new": [
+  "digilocker"
+ ],
  "manual_check": [
-  "digilocker",
   "ayushman-bharat-pmjay",
   "national-consumer-helpline",
   "pm-ajay",
@@ -80,7 +81,7 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "<urlopen error [Errno -3] Temporary failure in name resolution>"
   ],
   [
    "jan-suraksha",
