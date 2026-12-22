@@ -1,6 +1,7 @@
 {
- "run": "2026-12-21",
+ "run": "2026-12-22",
  "changed": [
+  "digilocker",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -30,12 +31,9 @@
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
-  "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
- "new": [
-  "digilocker"
- ],
+ "new": [],
  "manual_check": [
   "ayushman-bharat-pmjay",
   "national-consumer-helpline",
