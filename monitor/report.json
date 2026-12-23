@@ -1,7 +1,8 @@
 {
- "run": "2026-12-22",
+ "run": "2026-12-23",
  "changed": [
   "digilocker",
+  "instant-e-pan",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -13,6 +14,7 @@
   "janani-suraksha-yojana",
   "kisan-credit-card",
   "lakhpati-didi-day-nrlm",
+  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
   "pm-internship",
@@ -55,7 +57,7 @@
   ],
   [
    "domicile-certificate-maharashtra",
-   "<urlopen error timed out>"
+   "<urlopen error [Errno -5] No address associated with hostname>"
   ],
   [
    "income-certificate-maharashtra",
@@ -79,7 +81,7 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error [Errno -3] Temporary failure in name resolution>"
+   "<urlopen error timed out>"
   ],
   [
    "jan-suraksha",
