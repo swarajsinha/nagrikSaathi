@@ -1,8 +1,8 @@
 {
- "run": "2026-12-23",
+ "run": "2026-12-24",
  "changed": [
   "digilocker",
-  "instant-e-pan",
+  "marriage-certificate",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -14,7 +14,6 @@
   "janani-suraksha-yojana",
   "kisan-credit-card",
   "lakhpati-didi-day-nrlm",
-  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
   "pm-internship",
@@ -38,6 +37,7 @@
  "new": [],
  "manual_check": [
   "ayushman-bharat-pmjay",
+  "lek-ladki-maharashtra",
   "national-consumer-helpline",
   "pm-ajay",
   "pmkvy"
@@ -57,7 +57,7 @@
   ],
   [
    "domicile-certificate-maharashtra",
-   "<urlopen error [Errno -5] No address associated with hostname>"
+   "<urlopen error timed out>"
   ],
   [
    "income-certificate-maharashtra",
@@ -81,7 +81,7 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error timed out>"
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
   ],
   [
    "jan-suraksha",
@@ -94,10 +94,6 @@
   [
    "ladli-laxmi-mp",
    "HTTP Error 500: Internal Server Error"
-  ],
-  [
-   "lek-ladki-maharashtra",
-   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi"
   ],
   [
    "mjpjay-maharashtra",
