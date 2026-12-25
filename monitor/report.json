@@ -1,8 +1,7 @@
 {
- "run": "2026-12-24",
+ "run": "2026-12-25",
  "changed": [
   "digilocker",
-  "marriage-certificate",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -14,8 +13,10 @@
   "janani-suraksha-yojana",
   "kisan-credit-card",
   "lakhpati-didi-day-nrlm",
+  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
+  "ncs-jobs",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
