@@ -1,5 +1,5 @@
 {
- "run": "2026-12-25",
+ "run": "2026-12-26",
  "changed": [
   "digilocker",
   "fake-loan-app",
@@ -29,7 +29,6 @@
   "pmfby",
   "pmfme",
   "pmgkay",
-  "rashtriya-vayoshri-yojana",
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
@@ -46,7 +45,7 @@
  "errors": [
   [
    "birth-certificate",
-   "<urlopen error [Errno 111] Connection refused>"
+   "<urlopen error [Errno -3] Temporary failure in name resolution>"
   ],
   [
    "caste-certificate-maharashtra",
@@ -54,7 +53,7 @@
   ],
   [
    "death-certificate",
-   "<urlopen error [Errno 111] Connection refused>"
+   "<urlopen error [Errno -3] Temporary failure in name resolution>"
   ],
   [
    "domicile-certificate-maharashtra",
