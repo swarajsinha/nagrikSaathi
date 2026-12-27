@@ -1,7 +1,6 @@
 {
- "run": "2026-12-26",
+ "run": "2026-12-27",
  "changed": [
-  "digilocker",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -16,7 +15,6 @@
   "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
-  "ncs-jobs",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -29,9 +27,11 @@
   "pmfby",
   "pmfme",
   "pmgkay",
+  "rashtriya-vayoshri-yojana",
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
+  "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
  "new": [],
@@ -39,13 +39,12 @@
   "ayushman-bharat-pmjay",
   "lek-ladki-maharashtra",
   "national-consumer-helpline",
-  "pm-ajay",
   "pmkvy"
  ],
  "errors": [
   [
    "birth-certificate",
-   "<urlopen error [Errno -3] Temporary failure in name resolution>"
+   "<urlopen error [Errno 111] Connection refused>"
   ],
   [
    "caste-certificate-maharashtra",
@@ -53,7 +52,7 @@
   ],
   [
    "death-certificate",
-   "<urlopen error [Errno -3] Temporary failure in name resolution>"
+   "<urlopen error [Errno 111] Connection refused>"
   ],
   [
    "domicile-certificate-maharashtra",
@@ -102,6 +101,10 @@
   [
    "nsap",
    "<urlopen error [Errno -2] Name or service not known>"
+  ],
+  [
+   "pm-ajay",
+   "HTTP Error 503: Service Unavailable"
   ],
   [
    "pm-mudra",
