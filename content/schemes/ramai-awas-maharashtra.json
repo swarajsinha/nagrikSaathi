@@ -4,7 +4,7 @@
  "en": "Ramai Awas Yojana – Rural & Urban (Maharashtra)",
  "level": 1,
  "dept": "State — Maharashtra",
- "status": "verified",
+ "status": "pending",
  "last_verified": "2026-10-13",
  "version": 1,
  "updated": "2026-10-13",
@@ -96,5 +96,6 @@
   "Confirmed from the Social Justice Department (Government of Maharashtra) page on 13 Oct 2026: eligibility, amounts, selection process, documents",
   "The page shows no date; current status and application process not confirmed"
  ],
- "state": "Maharashtra"
+ "state": "Maharashtra",
+ "change_note": "Official source changed on 2026-12-28; re-verify before marking verified."
 }

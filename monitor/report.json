@@ -1,5 +1,5 @@
 {
- "run": "2026-12-27",
+ "run": "2026-12-28",
  "changed": [
   "fake-loan-app",
   "abha-health-id",
@@ -27,11 +27,13 @@
   "pmfby",
   "pmfme",
   "pmgkay",
+  "ramai-awas-maharashtra",
   "rashtriya-vayoshri-yojana",
   "ration-card-nfsa",
   "samagra-id-mp",
+  "sanjay-gandhi-niradhar-maharashtra",
+  "shravan-bal-maharashtra",
   "udyam-registration",
-  "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
  "new": [],
@@ -39,6 +41,7 @@
   "ayushman-bharat-pmjay",
   "lek-ladki-maharashtra",
   "national-consumer-helpline",
+  "pm-ajay",
   "pmkvy"
  ],
  "errors": [
@@ -101,10 +104,6 @@
   [
    "nsap",
    "<urlopen error [Errno -2] Name or service not known>"
-  ],
-  [
-   "pm-ajay",
-   "HTTP Error 503: Service Unavailable"
   ],
   [
    "pm-mudra",

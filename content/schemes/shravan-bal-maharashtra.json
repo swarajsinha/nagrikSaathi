@@ -1,6 +1,6 @@
 {
  "slug": "shravan-bal-maharashtra",
- "status": "verified",
+ "status": "pending",
  "last_verified": "2026-10-23",
  "version": 1,
  "updated": "2026-10-23",
@@ -70,5 +70,6 @@
   "Documents and current status not confirmed; the page shows no date"
  ],
  "benefit_hi": "महाराष्ट्र सरकार की वृद्धावस्था योजना: 65 साल और उससे ऊपर के बुज़ुर्ग, जिनका नाम BPL सूची में है या जिनकी वार्षिक आय ₹21,000 से कम है, को ₹1,500 प्रति माह।",
- "benefit_en": "A Maharashtra old-age scheme: ₹1,500 a month for people aged 65 and above whose names are on the BPL list or whose annual income is below ₹21,000."
+ "benefit_en": "A Maharashtra old-age scheme: ₹1,500 a month for people aged 65 and above whose names are on the BPL list or whose annual income is below ₹21,000.",
+ "change_note": "Official source changed on 2026-12-28; re-verify before marking verified."
 }
