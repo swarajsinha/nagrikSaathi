@@ -1,6 +1,7 @@
 {
- "run": "2026-12-28",
+ "run": "2026-12-29",
  "changed": [
+  "digilocker",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -12,9 +13,10 @@
   "janani-suraksha-yojana",
   "kisan-credit-card",
   "lakhpati-didi-day-nrlm",
-  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
+  "ncs-jobs",
+  "nsp-scholarship",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -27,12 +29,10 @@
   "pmfby",
   "pmfme",
   "pmgkay",
-  "ramai-awas-maharashtra",
   "rashtriya-vayoshri-yojana",
   "ration-card-nfsa",
   "samagra-id-mp",
-  "sanjay-gandhi-niradhar-maharashtra",
-  "shravan-bal-maharashtra",
+  "swadhar-maharashtra",
   "udyam-registration",
   "vb-g-ram-g"
  ],
@@ -41,8 +41,7 @@
   "ayushman-bharat-pmjay",
   "lek-ladki-maharashtra",
   "national-consumer-helpline",
-  "pm-ajay",
-  "pmkvy"
+  "pm-ajay"
  ],
  "errors": [
   [

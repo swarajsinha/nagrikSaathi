@@ -1,6 +1,6 @@
 {
  "slug": "swadhar-maharashtra",
- "status": "verified",
+ "status": "pending",
  "last_verified": "2026-10-23",
  "version": 1,
  "updated": "2026-10-23",
@@ -76,5 +76,6 @@
   "Documents and current status not confirmed; the page shows no date"
  ],
  "benefit_hi": "जिन SC और नवबौद्ध विद्यार्थियों को सरकारी छात्रावास में प्रवेश मिलने की पात्रता है पर प्रवेश नहीं मिला, उन्हें भोजन और आवास के लिए सालाना राशि: मुंबई शहर/उपनगर, नवी मुंबई, ठाणे, पुणे, पिंपरी-चिंचवड़, नागपुर में ₹60,000; अन्य संभागीय शहरों और शेष क्लास C महानगरपालिकाओं में ₹51,000; अन्य ज़िलों में ₹43,000; तालुका स्तर पर ₹38,000।",
- "benefit_en": "Annual amount for food and accommodation to SC and Neo-Buddhist students who are eligible for a government hostel: ₹60,000 in Mumbai City / Suburban, Navi Mumbai, Thane, Pune, Pimpri-Chinchwad and Nagpur; ₹51,000 in other divisional cities and remaining Class C municipal corporations; ₹43,000 in other districts; ₹38,000 at taluka level."
+ "benefit_en": "Annual amount for food and accommodation to SC and Neo-Buddhist students who are eligible for a government hostel: ₹60,000 in Mumbai City / Suburban, Navi Mumbai, Thane, Pune, Pimpri-Chinchwad and Nagpur; ₹51,000 in other divisional cities and remaining Class C municipal corporations; ₹43,000 in other districts; ₹38,000 at taluka level.",
+ "change_note": "Official source changed on 2026-12-29; re-verify before marking verified."
 }
