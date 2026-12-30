@@ -1,7 +1,6 @@
 {
- "run": "2026-12-29",
+ "run": "2026-12-30",
  "changed": [
-  "digilocker",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -15,8 +14,6 @@
   "lakhpati-didi-day-nrlm",
   "mission-shakti",
   "namaste",
-  "ncs-jobs",
-  "nsp-scholarship",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -32,8 +29,6 @@
   "rashtriya-vayoshri-yojana",
   "ration-card-nfsa",
   "samagra-id-mp",
-  "swadhar-maharashtra",
-  "udyam-registration",
   "vb-g-ram-g"
  ],
  "new": [],
@@ -41,7 +36,9 @@
   "ayushman-bharat-pmjay",
   "lek-ladki-maharashtra",
   "national-consumer-helpline",
-  "pm-ajay"
+  "pm-ajay",
+  "pmkvy",
+  "udyam-registration"
  ],
  "errors": [
   [
@@ -82,7 +79,7 @@
   ],
   [
    "gaon-ki-beti-pratibha-kiran-mp",
-   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "<urlopen error timed out>"
   ],
   [
    "jan-suraksha",
