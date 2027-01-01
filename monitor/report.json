@@ -1,7 +1,6 @@
 {
- "run": "2026-12-31",
+ "run": "2027-01-01",
  "changed": [
-  "digilocker",
   "fake-loan-app",
   "abha-health-id",
   "ayushman-vay-vandana",
@@ -13,10 +12,8 @@
   "janani-suraksha-yojana",
   "kisan-credit-card",
   "lakhpati-didi-day-nrlm",
-  "mahadbt-maharashtra",
   "mission-shakti",
   "namaste",
-  "ncs-jobs",
   "pm-internship",
   "pm-janaushadhi",
   "pm-janman",
@@ -33,7 +30,6 @@
   "ration-card-nfsa",
   "samagra-id-mp",
   "udyam-registration",
-  "vayoshri-maharashtra",
   "vb-g-ram-g"
  ],
  "new": [],
@@ -43,6 +39,7 @@
   "lek-ladki-maharashtra",
   "national-consumer-helpline",
   "pm-ajay",
+  "pm-poshan",
   "pmkvy"
  ],
  "errors": [
@@ -69,6 +66,26 @@
   [
    "voter-registration-form-6",
    "<urlopen error [Errno 104] Connection reset by peer>"
+  ],
+  [
+   "fake-customer-care",
+   "HTTP Error 400: Bad Request"
+  ],
+  [
+   "fake-job-offer",
+   "HTTP Error 400: Bad Request"
+  ],
+  [
+   "fake-scheme-registration",
+   "HTTP Error 400: Bad Request"
+  ],
+  [
+   "kyc-scam",
+   "HTTP Error 400: Bad Request"
+  ],
+  [
+   "upi-otp-fraud",
+   "HTTP Error 400: Bad Request"
   ],
   [
    "aaple-sarkar-maharashtra",
@@ -108,10 +125,6 @@
   ],
   [
    "pm-mudra",
-   "<urlopen error timed out>"
-  ],
-  [
-   "pm-poshan",
    "<urlopen error timed out>"
   ],
   [
