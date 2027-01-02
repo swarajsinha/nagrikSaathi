@@ -1,6 +1,6 @@
 {
  "slug": "shahu-maharaj-fee-maharashtra",
- "status": "verified",
+ "status": "pending",
  "last_verified": "2026-10-23",
  "version": 1,
  "updated": "2026-10-23",
@@ -72,5 +72,6 @@
   "The exact income-limit figure, eligible courses and documents not confirmed"
  ],
  "benefit_hi": "महाराष्ट्र में आर्थिक रूप से कमज़ोर (EWS), सामाजिक-शैक्षिक पिछड़े (SEBC) और आर्थिक रूप से पिछड़े (EBC) वर्ग के विद्यार्थियों को शैक्षणिक और परीक्षा शुल्क में रियायत: छात्रों को 50%, छात्राओं को 100% (छात्राओं के लिए 100% शैक्षणिक वर्ष 2024-25 से लागू)।",
- "benefit_en": "Concession in academic and examination fees for students of the economically weaker (EWS), socially and educationally backward (SEBC) and economically backward (EBC) categories in Maharashtra: 50% for male students, 100% for female students (100% for girls applies from academic year 2024-25)."
+ "benefit_en": "Concession in academic and examination fees for students of the economically weaker (EWS), socially and educationally backward (SEBC) and economically backward (EBC) categories in Maharashtra: 50% for male students, 100% for female students (100% for girls applies from academic year 2024-25).",
+ "change_note": "Official source changed on 2027-01-02; re-verify before marking verified."
 }
